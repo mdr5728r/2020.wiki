@@ -58,4 +58,4 @@ Os estudantes farão uso de computadores pessoais com sistemas operacionais Wind
 A avaliação será feita por meio de listas de exercícios individuais e semanais. 
 
 #### Nota:
-As aulas teóricas e práticas serão ministradas na Sala de Estação de Trabalho do InRad localizada no 1o. andar do Prédio do Instituto de Radiologia do Hospital das Clínicas da FMUSP (InRad), Portaria 1, sito à [Travessa da Rua Dr. Ovídio Pires de Campos, 75](https://goo.gl/maps/5Kyt5J3vyaVE5uXF7).  
+As aulas teóricas e práticas serão ministradas na Sala de Estação de Trabalho do InRad localizada no 1o. andar do Prédio do Instituto de Radiologia do Hospital das Clínicas da FMUSP (InRad), Portaria 1, sito à [Travessa da Rua Dr. Ovídio Pires de Campos, 75](https://goo.gl/maps/5Kyt5J3vyaVE5uXF7 "Veja no GoogleMap a localização do InRad").  
