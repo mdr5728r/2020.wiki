@@ -1,8 +1,8 @@
 # Welcome to the MDR5728 - 2020 wiki!
 
-Follow the MDR5728 Course description in Portuguese:
+Follows the MDR5728 Course description in Portuguese:
 
-## PROGRAMA
+## DESCRIÇÃO DO PROGRAMA
 
 ### OBJETIVOS:
 Apresentar e discutir conceitos e métodos bioestatísticos essenciais em estudos clínicos e experimentais em medicina, em particular em radiologia. Instrumentar alunos com conceitos teóricos e ferramentas computacionais que entenda os princípios de planejamento estudos em métodos diagnósticos, coletar dados e conduzir análise de dados com métodos quantitativos pelo uso de técnicas estatísticas apropriadas. Reforçar a importância da reprodutibilidade dos protocolos experimentais e dos procedimentos de análises 
@@ -37,7 +37,7 @@ Esta disciplina com conteúdo conceitual e prático, pretende enfocar nos concei
 8.	Desenhos de estudos, revisão sistematizada e nível de evidência;
 9.	Fontes de viés em estudos sobre “desempenho diagnóstico” em radiologia.
 
-BIBLIOGRAFIA:
+### BIBLIOGRAFIA:
 
 1.	Sardanelli F, Di Leo G (2009) Biostatistics for Radiologists: Planning, Performing, and Writing a Radiologic Study. Itália: Springer-Verlag. 
 2.	Zhou X-H, Obuchowski NA, McClish DK (2002) Statistical Methods in Diagnostic Medicine. EUA: John Wiley & Sons.
@@ -49,13 +49,13 @@ BIBLIOGRAFIA:
 8.	Outros artigos científicos
 
 ### CRITÉRIOS DE AVALIAÇÃO:
-Média aritmética das listas de exercícios maior ou igual a 5,0 e frequência maior que 75%. 
+> Média aritmética das listas de exercícios maior ou igual a 5,0 e frequência maior que 75%. 
 
 ### OBSERVAÇÕES:
-Os estudantes farão uso de computadores pessoais com sistemas operacionais Windows, Mac OS X ou Linux. Assim espera-se que cada aluno disponha de ou tenha acesso a um microcomputador pessoal para o estudo e realização dos exercícios práticos, bem como elaboração dos relatórios. Todos os programas de análise estatística usados no curso serão softwares livres e gratuitos, exceto o programa de planilha eletrônica Microsoft Excel, que poderá ser substituída pela versão livre disponíveis nos três sistemas operacionais correntemente usados na área acadêmica: Libre Office. 
+> Os estudantes farão uso de computadores pessoais com sistemas operacionais Windows, Mac OS X ou Linux. Assim espera-se que cada aluno disponha de ou tenha acesso a um microcomputador pessoal para o estudo e realização dos exercícios práticos, bem como elaboração dos relatórios. Todos os programas de análise estatística usados no curso serão softwares livres e gratuitos, exceto o programa de planilha eletrônica Microsoft Excel, que poderá ser substituída pela versão livre disponíveis nos três sistemas operacionais correntemente usados na área acadêmica: Libre Office. 
 
 #### Forma de avaliação: 
-A avaliação será feita por meio de listas de exercícios individuais e semanais. 
+> A avaliação será feita por meio de listas de exercícios individuais e semanais. 
 
-#### Nota:
-As aulas teóricas e práticas serão ministradas na Sala de Estação de Trabalho do InRad localizada no 1o. andar do Prédio do Instituto de Radiologia do Hospital das Clínicas da FMUSP (InRad), Portaria 1, sito à [Travessa da Rua Dr. Ovídio Pires de Campos, 75](https://goo.gl/maps/5Kyt5J3vyaVE5uXF7 "Veja no GoogleMap a localização do InRad").  
+#### Local das aulas:
+> As aulas teóricas e práticas serão ministradas na Sala de Estação de Trabalho do InRad localizada no 1o. andar do Prédio do Instituto de Radiologia do Hospital das Clínicas da FMUSP (InRad), Portaria 1, sito à [Travessa da Rua Dr. Ovídio Pires de Campos, 75](https://goo.gl/maps/5Kyt5J3vyaVE5uXF7 "Veja no GoogleMap a localização do InRad").  
